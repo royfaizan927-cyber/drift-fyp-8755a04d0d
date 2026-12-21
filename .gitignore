@@ -1,0 +1,10 @@
+node_modules
+.env
+data
+backups
+.git
+__pycache__
+
+.vercel
+.env.*
+!.env.example

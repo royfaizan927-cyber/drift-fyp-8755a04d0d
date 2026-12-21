@@ -1,0 +1,11 @@
+ai/
+node_modules/
+.env*
+.git/
+.github/
+*.md
+test.mjs
+model.test.mjs
+scores.json
+local.mjs
+*.ps1
